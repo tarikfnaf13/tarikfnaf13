@@ -4,10 +4,11 @@
 ---
 
 ### 🎮 Üzerinde çalıştıklarım
+- **[OmniPlay](https://github.com/tarikfnaf13/omniplay)** — Türkçe, ücretsiz ve açık kaynak retro oyun oynatıcısı (Python + pygame + libretro).
+  Sürükle, bırak, oyna: NES, SNES, PS1, PS2, Mega Drive, Game Boy / GBA ve PC Engine tek pencerede.
+  **[⬇️ İndir (v0.1.0)](https://github.com/tarikfnaf13/omniplay/releases/latest)**
 - **[PROJECT: LEFTOVER](https://github.com/tarikfnaf13/project-leftover)** — Godot 4 ile yaptığım 3D psikolojik korku oyunu. Terk edilmiş bir
   pizzacıdan, yaralı bir genç ve bozuk bir rakun maskotla 7 gecede kaçış.
-- **[Retro Launcher](https://github.com/tarikfnaf13/retro-launcher)** — PS1 tarzı oyun menüsü (Python + pygame). NES, SNES, PS1 ve PS2
-  emülatörlerini tek ekrandan açıyor.
 
 ### 💻 Kodladığım diller
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
