@@ -44,4 +44,4 @@ bir pizzacıdan, bozuk bir rakun maskotla kaçış.
 [![YouTube](https://img.shields.io/badge/YouTube-@w4lynx13-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@w4lynx13)
 [![Discord](https://img.shields.io/badge/Discord-OmniPlay-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/fnCGRbQQur)
 [![Instagram](https://img.shields.io/badge/Instagram-@omniplay.tr-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/omniplay.tr/)
-[![Instagram](https://img.shields.io/badge/Instagram-@playomniplay-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/playomniplay/)
+[![Instagram](https://img.shields.io/badge/Instagram-@omniplay__official-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/omniplay_official/)
