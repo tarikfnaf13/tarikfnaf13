@@ -15,6 +15,8 @@ Bluetooth kol desteği, çekirdekler uygulamanın içinde (internetsiz), ucuz TV
 
 **LEFTOVER** *(yapım aşamasında)* — Unity ile yaptığım, Türkçe, ücretsiz ve resmî olmayan bir FNAF hayran oyunu: yedi gece, üç son. Yaralı bir gençle onunla bağlı bozuk bir animatroniğin terk edilmiş bir binadan çıkış hikâyesi. Senaryo bana ait.
 
+**United Of States America Police One Day's** *(yapım aşamasında)* — GTA V (tek oyunculu) için sıfırdan yazdığım polis, ambulans ve itfaiye modu; LSPDFR gerektirmez, C# ile yazıldı. İlk sürüm 0.1, Ocak'ın ilk çeyreğinde.
+
 ### Kullandığım diller
 ![C++](https://img.shields.io/badge/C%2B%2B20-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
