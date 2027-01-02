@@ -17,16 +17,14 @@ Bluetooth kol desteği, çekirdekler uygulamanın içinde (internetsiz), ucuz TV
 
 **United Of States America Police One Day's** *(yapım aşamasında)* — GTA V (tek oyunculu) için sıfırdan yazdığım polis, ambulans ve itfaiye modu; LSPDFR gerektirmez, C# ile yazıldı. İlk sürüm 0.1, Ocak'ın ilk çeyreğinde.
 
+**[Mühür](https://github.com/tarikfnaf13/muhur-tanitim)** — okulda, işte ve kirada yaşananlar için cihazda şifreli duran, ücretsiz olay defteri. Hesap ve sunucu yok; Android ve bilgisayarda çalışır. **[Mühür 0.1'i indir](https://github.com/tarikfnaf13/muhur-tanitim/releases/latest)**
+
 ### Kullandığım diller
 ![C++](https://img.shields.io/badge/C%2B%2B20-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![GLSL](https://img.shields.io/badge/GLSL-5586A4?style=for-the-badge&logo=opengl&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-
-### Öğrendiğim diller
-![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
 ### Araçlar ve motorlar
 ![SDL](https://img.shields.io/badge/SDL3-1D4F91?style=for-the-badge&logoColor=white)
